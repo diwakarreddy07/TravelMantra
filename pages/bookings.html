@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings - Travel Mantra</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">TM</div>
+                <span class="logo-text">Travel<span class="logo-accent">Mantra</span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="places.html" class="nav-link"><i class="fas fa-map-marker-alt"></i><span>Places</span></a>
+                <a href="hotels.html" class="nav-link"><i class="fas fa-hotel"></i><span>Hotels</span></a>
+                <a href="rides.html" class="nav-link"><i class="fas fa-car"></i><span>Rides</span></a>
+                <a href="bookings.html" class="nav-link active"><i class="fas fa-calendar"></i><span>Bookings</span></a>
+                <a href="settings.html" class="nav-link"><i class="fas fa-cog"></i><span>Settings</span></a>
+            </div>
+            
+            <div class="user-section">
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="nav-text">Alerts</span>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="currency-selector">
+                    <i class="fas fa-rupee-sign"></i>
+                    <span class="nav-text">INR</span>
+                </div>
+                <div class="language-selector">
+                    <i class="fas fa-globe"></i>
+                    <span class="nav-text">EN</span>
+                </div>
+                <div class="user-menu">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=30&h=30&fit=crop&crop=face" alt="User" class="user-avatar">
+                    <span class="user-name">Guest</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bookings Header -->
+    <section class="bookings-header">
+        <div class="container">
+            <h1><i class="fas fa-calendar-check"></i> My Bookings</h1>
+            <p>Manage all your travel bookings in one place</p>
+        </div>
+    </section>
+
+    <!-- Booking Tabs -->
+    <section class="booking-tabs-section">
+        <div class="container">
+            <div class="booking-tabs">
+                <button class="booking-tab active" data-tab="all"><i class="fas fa-list"></i> All Bookings</button>
+                <button class="booking-tab" data-tab="places"><i class="fas fa-map-marker-alt"></i> Places</button>
+                <button class="booking-tab" data-tab="hotels"><i class="fas fa-hotel"></i> Hotels</button>
+                <button class="booking-tab" data-tab="rides"><i class="fas fa-car"></i> Rides</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bookings Content -->
+    <section class="bookings-content">
+        <div class="container">
+            <!-- All Bookings Tab -->
+            <div class="booking-tab-content active" id="all-tab">
+                <div class="bookings-grid" id="allBookings">
+                    <!-- Sample booking cards -->
+                    <div class="booking-card">
+                        <div class="booking-header">
+                            <div class="booking-type">
+                                <i class="fas fa-monument"></i>
+                                <span>Place Booking</span>
+                            </div>
+                            <div class="booking-status confirmed">
+                                <i class="fas fa-check-circle"></i> Confirmed
+                            </div>
+                        </div>
+                        <div class="booking-details">
+                            <h3>Golkonda Fort</h3>
+                            <div class="booking-info">
+                                <div class="info-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Dec 25, 2024</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2 People</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-rupee-sign"></i>
+                                    <span>₹200</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-actions">
+                            <button class="btn-secondary"><i class="fas fa-eye"></i> View Details</button>
+                            <button class="btn-primary"><i class="fas fa-download"></i> Download Ticket</button>
+                        </div>
+                    </div>
+
+                    <div class="booking-card">
+                        <div class="booking-header">
+                            <div class="booking-type">
+                                <i class="fas fa-hotel"></i>
+                                <span>Hotel Booking</span>
+                            </div>
+                            <div class="booking-status pending">
+                                <i class="fas fa-clock"></i> Pending
+                            </div>
+                        </div>
+                        <div class="booking-details">
+                            <h3>Taj Falaknuma Palace</h3>
+                            <div class="booking-info">
+                                <div class="info-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Dec 28-30, 2024</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-bed"></i>
+                                    <span>1 Room</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-rupee-sign"></i>
+                                    <span>₹30,000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-actions">
+                            <button class="btn-secondary"><i class="fas fa-edit"></i> Modify</button>
+                            <button class="btn-danger"><i class="fas fa-times"></i> Cancel</button>
+                        </div>
+                    </div>
+
+                    <div class="booking-card">
+                        <div class="booking-header">
+                            <div class="booking-type">
+                                <i class="fas fa-car"></i>
+                                <span>Ride Booking</span>
+                            </div>
+                            <div class="booking-status confirmed">
+                                <i class="fas fa-check-circle"></i> Confirmed
+                            </div>
+                        </div>
+                        <div class="booking-details">
+                            <h3>Cab to Charminar</h3>
+                            <div class="booking-info">
+                                <div class="info-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Dec 26, 2024</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>10:00 AM</span>
+                                </div>
+                                <div class="info-item">
+                                    <i class="fas fa-rupee-sign"></i>
+                                    <span>₹150</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-actions">
+                            <button class="btn-secondary"><i class="fas fa-phone"></i> Call Driver</button>
+                            <button class="btn-primary"><i class="fas fa-map-marker-alt"></i> Track Ride</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Places Tab -->
+            <div class="booking-tab-content" id="places-tab">
+                <div class="bookings-grid">
+                    <div class="empty-state">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>No Place Bookings</h3>
+                        <p>You haven't booked any places yet</p>
+                        <a href="places.html" class="btn-primary"><i class="fas fa-plus"></i> Book Places</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hotels Tab -->
+            <div class="booking-tab-content" id="hotels-tab">
+                <div class="bookings-grid">
+                    <div class="empty-state">
+                        <i class="fas fa-hotel"></i>
+                        <h3>No Hotel Bookings</h3>
+                        <p>You haven't booked any hotels yet</p>
+                        <a href="hotels.html" class="btn-primary"><i class="fas fa-plus"></i> Book Hotels</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rides Tab -->
+            <div class="booking-tab-content" id="rides-tab">
+                <div class="bookings-grid">
+                    <div class="empty-state">
+                        <i class="fas fa-car"></i>
+                        <h3>No Ride Bookings</h3>
+                        <p>You haven't booked any rides yet</p>
+                        <a href="rides.html" class="btn-primary"><i class="fas fa-plus"></i> Book Rides</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/booking.js"></script>
+</body>
+</html>

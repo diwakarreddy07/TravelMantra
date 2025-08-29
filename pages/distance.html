@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distance Calculator - Travel Mantra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo">Travel Mantra</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="distance.html">Distance</a></li>
+            <li><a href="booking.html">Bookings</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header>
+    <h1>Distance Calculator</h1>
+    <p>Find places within your preferred travel distance</p>
+</header>
+
+<main>
+    <div class="calculator-section">
+        <div class="distance-input">
+            <h3>Enter Your Maximum Travel Distance</h3>
+            <input type="number" id="maxDistance" placeholder="Enter distance in km" min="0" max="1000">
+            <button onclick="findPlaces()">Find Places</button>
+        </div>
+        
+        <div class="results-section" id="results">
+            <h3>Places within your range:</h3>
+            <div id="placesList"></div>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+<script src="distance.js"></script>
+</body>
+</html>

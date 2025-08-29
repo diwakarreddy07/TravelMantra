@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Travel Mantra</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">TM</div>
+                <span class="logo-text">Travel<span class="logo-accent">Mantra</span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="places.html" class="nav-link"><i class="fas fa-map-marker-alt"></i><span>Places</span></a>
+                <a href="hotels.html" class="nav-link"><i class="fas fa-hotel"></i><span>Hotels</span></a>
+                <a href="rides.html" class="nav-link"><i class="fas fa-car"></i><span>Rides</span></a>
+                <a href="bookings.html" class="nav-link"><i class="fas fa-calendar"></i><span>Bookings</span></a>
+                <a href="settings.html" class="nav-link active"><i class="fas fa-cog"></i><span>Settings</span></a>
+            </div>
+            
+            <div class="user-section">
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="nav-text">Alerts</span>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="currency-selector">
+                    <i class="fas fa-rupee-sign"></i>
+                    <span class="nav-text">INR</span>
+                </div>
+                <div class="language-selector">
+                    <i class="fas fa-globe"></i>
+                    <span class="nav-text">EN</span>
+                </div>
+                <div class="user-menu">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=30&h=30&fit=crop&crop=face" alt="User" class="user-avatar">
+                    <span class="user-name">Guest</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Header -->
+    <section class="settings-header">
+        <div class="container">
+            <h1><i class="fas fa-cog"></i> Settings</h1>
+            <p>Manage your account preferences and application settings</p>
+        </div>
+    </section>
+
+    <!-- Settings Content -->
+    <section class="settings-content">
+        <div class="container">
+            <div class="settings-layout">
+                <!-- Settings Sidebar -->
+                <div class="settings-sidebar">
+                    <div class="settings-menu">
+                        <button class="settings-menu-item active" data-section="profile">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Settings</span>
+                        </button>
+                        <button class="settings-menu-item" data-section="preferences">
+                            <i class="fas fa-sliders-h"></i>
+                            <span>Preferences</span>
+                        </button>
+                        <button class="settings-menu-item" data-section="notifications">
+                            <i class="fas fa-bell"></i>
+                            <span>Notifications</span>
+                        </button>
+                        <button class="settings-menu-item" data-section="privacy">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Privacy & Security</span>
+                        </button>
+                        <button class="settings-menu-item" data-section="payment">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Payment Methods</span>
+                        </button>
+                        <button class="settings-menu-item" data-section="help">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Help & Support</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Settings Main Content -->
+                <div class="settings-main">
+                    <!-- Profile Settings -->
+                    <div class="settings-section active" id="profile-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-user"></i> Profile Settings</h2>
+                            <p>Update your personal information and profile details</p>
+                        </div>
+                        
+                        <div class="settings-card">
+                            <div class="profile-photo-section">
+                                <div class="profile-photo">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&fit=crop&crop=face" alt="Profile" id="profileImage">
+                                    <div class="photo-overlay">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                </div>
+                                <div class="photo-actions">
+                                    <button class="btn-secondary"><i class="fas fa-upload"></i> Upload Photo</button>
+                                    <button class="btn-danger"><i class="fas fa-trash"></i> Remove</button>
+                                </div>
+                            </div>
+                            
+                            <form class="profile-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label><i class="fas fa-user"></i> First Name</label>
+                                        <input type="text" id="profileFirstName" placeholder="Enter first name">
+                                    </div>
+                                    <div class="form-group">
+                                        <label><i class="fas fa-user"></i> Last Name</label>
+                                        <input type="text" id="profileLastName" placeholder="Enter last name">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label><i class="fas fa-envelope"></i> Email Address</label>
+                                    <input type="email" id="profileEmail" placeholder="Enter email address">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label><i class="fas fa-phone"></i> Phone Number</label>
+                                    <input type="tel" id="profilePhone" placeholder="Enter phone number">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                                    <input type="text" id="profileLocation" placeholder="Enter your city">
+                                </div>
+                                
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-primary">
+                                        <i class="fas fa-save"></i> Save Changes
+                                    </button>
+                                    <button type="button" class="btn-secondary">
+                                        <i class="fas fa-undo"></i> Reset
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="settings-section" id="preferences-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-sliders-h"></i> Preferences</h2>
+                            <p>Customize your travel preferences and app settings</p>
+                        </div>
+                        
+                        <div class="settings-card">
+                            <div class="preference-group">
+                                <h3><i class="fas fa-globe"></i> Language & Region</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label>Language</label>
+                                        <select id="languageSelect">
+                                            <option value="en">English</option>
+                                            <option value="hi">Hindi</option>
+                                            <option value="te">Telugu</option>
+                                            <option value="ta">Tamil</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Currency</label>
+                                        <select id="currencySelect">
+                                            <option value="INR">Indian Rupee (₹)</option>
+                                            <option value="USD">US Dollar ($)</option>
+                                            <option value="EUR">Euro (€)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="preference-group">
+                                <h3><i class="fas fa-route"></i> Travel Preferences</h3>
+                                <div class="form-group">
+                                    <label>Preferred Travel Distance</label>
+                                    <select id="travelDistance">
+                                        <option value="25">Within 25 km</option>
+                                        <option value="50">Within 50 km</option>
+                                        <option value="100">Within 100 km</option>
+                                        <option value="200">Within 200 km</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label>Preferred Place Types</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" value="historical">
+                                            <span class="checkmark"></span>
+                                            <i class="fas fa-monument"></i> Historical Sites
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" value="natural">
+                                            <span class="checkmark"></span>
+                                            <i class="fas fa-mountain"></i> Natural Attractions
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" value="religious">
+                                            <span class="checkmark"></span>
+                                            <i class="fas fa-place-of-worship"></i> Religious Places
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" value="adventure">
+                                            <span class="checkmark"></span>
+                                            <i class="fas fa-hiking"></i> Adventure Sports
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notifications -->
+                    <div class="settings-section" id="notifications-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-bell"></i> Notification Settings</h2>
+                            <p>Control how and when you receive notifications</p>
+                        </div>
+                        
+                        <div class="settings-card">
+                            <div class="notification-group">
+                                <h3><i class="fas fa-envelope"></i> Email Notifications</h3>
+                                <div class="toggle-group">
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h4>Booking Confirmations</h4>
+                                            <p>Receive email confirmations for your bookings</p>
+                                        </div>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h4>Special Offers</h4>
+                                            <p>Get notified about deals and promotions</p>
+                                        </div>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox">
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="notification-group">
+                                <h3><i class="fas fa-mobile-alt"></i> Push Notifications</h3>
+                                <div class="toggle-group">
+                                    <div class="toggle-item">
+                                        <div class="toggle-info">
+                                            <h4>Trip Reminders</h4>
+                                            <p>Reminders about upcoming trips and bookings</p>
+                                        </div>
+                                        <label class="toggle-switch">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Privacy & Security -->
+                    <div class="settings-section" id="privacy-section">
+                        <div class="section-header">
+                            <h2><i class="fas fa-shield-alt"></i> Privacy & Security</h2>
+                            <p>Manage your privacy settings and account security</p>
+                        </div>
+                        
+                        <div class="settings-card">
+                            <div class="security-group">
+                                <h3><i class="fas fa-lock"></i> Password & Security</h3>
+                                <div class="security-actions">
+                                    <button class="security-btn">
+                                        <i class="fas fa-key"></i>
+                                        <div>
+                                            <h4>Change Password</h4>
+                                            <p>Update your account password</p>
+                                        </div>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                    
+                                    <button class="security-btn">
+                                        <i class="fas fa-shield-alt"></i>
+                                        <div>
+                                            <h4>Two-Factor Authentication</h4>
+                                            <p>Add an extra layer of security</p>
+                                        </div>
+                                        <i class="fas fa-chevron-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "bookings": [],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Taj Krishna",
+      "rating": 4.8,
+      "price": 8500,
+      "location": "Banjara Hills, Hyderabad",
+      "amenities": ["WiFi", "Pool", "Spa", "Restaurant"]
+    },
+    {
+      "id": 2,
+      "name": "ITC Kohenur",
+      "rating": 4.7,
+      "price": 7200,
+      "location": "HITEC City, Hyderabad",
+      "amenities": ["WiFi", "Gym", "Restaurant", "Business Center"]
+    }
+  ],
+  "rides": [
+    {
+      "id": 1,
+      "type": "cab",
+      "name": "Sedan",
+      "price": 12,
+      "capacity": 4
+    },
+    {
+      "id": 2,
+      "type": "bike",
+      "name": "Royal Enfield",
+      "price": 800,
+      "capacity": 2
+    }
+  ]
+}

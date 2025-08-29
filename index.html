@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Mantra - Discover Amazing Places</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo-icon">TM</div>
+                <span class="logo-text">Travel<span class="logo-accent">Mantra</span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active"><i class="fas fa-home"></i><span>Home</span></a>
+                <a href="pages/places.html" class="nav-link"><i class="fas fa-map-marker-alt"></i><span>Places</span></a>
+                <a href="pages/hotels.html" class="nav-link"><i class="fas fa-hotel"></i><span>Hotels</span></a>
+                <a href="pages/rides.html" class="nav-link"><i class="fas fa-car"></i><span>Rides</span></a>
+                <a href="pages/bookings.html" class="nav-link"><i class="fas fa-calendar"></i><span>Bookings</span></a>
+                <a href="pages/settings.html" class="nav-link"><i class="fas fa-cog"></i><span>Settings</span></a>
+            </div>
+            
+            <div class="user-section">
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="nav-text">Alerts</span>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="currency-selector">
+                    <i class="fas fa-rupee-sign"></i>
+                    <span class="nav-text">INR</span>
+                </div>
+                <div class="language-selector">
+                    <i class="fas fa-globe"></i>
+                    <span class="nav-text">EN</span>
+                </div>
+                <div class="user-menu">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=30&h=30&fit=crop&crop=face" alt="User" class="user-avatar">
+                    <span class="user-name">Guest</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Distance Search -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&h=1080&fit=crop" alt="Travel Background" class="hero-bg-img">
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Discover Amazing Places Near You</h1>
+                <p class="hero-subtitle">Find the perfect destination within your preferred travel distance</p>
+            </div>
+            
+            <!-- Advanced Distance Search Widget -->
+            <div class="search-widget">
+                <div class="search-tabs">
+                    <button class="search-tab active" data-tab="distance"><i class="fas fa-route"></i> Distance Search</button>
+                    <button class="search-tab" data-tab="location"><i class="fas fa-map-marker-alt"></i> Location Search</button>
+                    <button class="search-tab" data-tab="category"><i class="fas fa-list"></i> Category Search</button>
+                </div>
+                
+                <div class="search-content">
+                    <!-- Distance Search Tab -->
+                    <div class="tab-content active" id="distance-tab">
+                        <div class="distance-controls">
+                            <div class="distance-input-group">
+                                <label>From Location</label>
+                                <div class="location-input">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <input type="text" id="fromLocation" placeholder="Enter your current location" value="Hyderabad, Telangana">
+                                    <button class="detect-location"><i class="fas fa-crosshairs"></i></button>
+                                </div>
+                            </div>
+                            
+                            <div class="distance-range-group">
+                                <label>Travel Distance Range</label>
+                                <div class="range-container">
+                                    <div class="range-inputs">
+                                        <input type="number" id="minDistance" placeholder="Min KM" value="0" min="0" max="1000">
+                                        <span class="range-separator">to</span>
+                                        <input type="number" id="maxDistance" placeholder="Max KM" value="50" min="0" max="1000">
+                                        <span class="km-label">KM</span>
+                                    </div>
+                                    <div class="range-slider-container">
+                                        <input type="range" id="distanceSlider" min="0" max="1000" value="50" class="distance-slider">
+                                        <div class="range-labels">
+                                            <span>0 KM</span>
+                                            <span>500 KM</span>
+                                            <span>1000 KM</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="filter-options">
+                                <div class="filter-group">
+                                    <label><i class="fas fa-list-alt"></i> Place Type</label>
+                                    <select id="placeType">
+                                        <option value="all"><i class="fas fa-globe"></i> All Places</option>
+                                        <option value="historical">🏛️ Historical Sites</option>
+                                        <option value="natural">🏔️ Natural Attractions</option>
+                                        <option value="religious">🕌 Religious Places</option>
+                                        <option value="adventure">🏃 Adventure Sports</option>
+                                        <option value="cultural">🎭 Cultural Sites</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="filter-group">
+                                    <label><i class="fas fa-wallet"></i> Budget Range</label>
+                                    <select id="budgetRange">
+                                        <option value="all">💰 Any Budget</option>
+                                        <option value="low">💵 ₹0 - ₹500</option>
+                                        <option value="medium">💴 ₹500 - ₹2000</option>
+                                        <option value="high">💶 ₹2000 - ₹5000</option>
+                                        <option value="luxury">💎 ₹5000+</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button class="search-btn" onclick="searchPlaces()">
+                                <i class="fas fa-search"></i>
+                                Find Amazing Places
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Location Search Tab -->
+                    <div class="tab-content" id="location-tab">
+                        <div class="location-search">
+                            <input type="text" placeholder="Search by city, state, or landmark..." class="location-search-input">
+                            <button class="search-btn"><i class="fas fa-search"></i> Search</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Category Search Tab -->
+                    <div class="tab-content" id="category-tab">
+                        <div class="category-grid">
+                            <div class="category-item" data-category="historical">
+                                <i class="fas fa-monument"></i>
+                                <span>Historical</span>
+                            </div>
+                            <div class="category-item" data-category="natural">
+                                <i class="fas fa-mountain"></i>
+                                <span>Natural</span>
+                            </div>
+                            <div class="category-item" data-category="religious">
+                                <i class="fas fa-place-of-worship"></i>
+                                <span>Religious</span>
+                            </div>
+                            <div class="category-item" data-category="adventure">
+                                <i class="fas fa-hiking"></i>
+                                <span>Adventure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Tourist Places</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Happy Travelers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div class="stat-number">4.8</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-building"></i></div>
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Partner Hotels</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Results Section -->
+    <section class="results-section" id="searchResults" style="display: none;">
+        <div class="container">
+            <div class="results-header">
+                <h2>Places Found</h2>
+                <div class="results-filters">
+                    <button class="filter-btn active" data-sort="distance">Sort by Distance</button>
+                    <button class="filter-btn" data-sort="rating">Sort by Rating</button>
+                    <button class="filter-btn" data-sort="price">Sort by Price</button>
+                </div>
+            </div>
+            <div class="places-grid" id="placesGrid">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Places Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Destinations</h2>
+            <div class="featured-grid">
+                <div class="featured-card large">
+                    <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&h=400&fit=crop" alt="Golkonda Fort">
+                    <div class="card-overlay">
+                        <div class="card-content">
+                            <h3>Golkonda Fort</h3>
+                            <p>Historic fortress with stunning architecture</p>
+                            <div class="card-stats">
+                                <span><i class="fas fa-map-marker-alt"></i> 0 km</span>
+                                <span><i class="fas fa-star"></i> 4.5</span>
+                                <span><i class="fas fa-rupee-sign"></i> 100</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop" alt="Charminar">
+                    <div class="card-overlay">
+                        <div class="card-content">
+                            <h3>Charminar</h3>
+                            <p>Iconic monument of Hyderabad</p>
+                            <div class="card-stats">
+                                <span><i class="fas fa-map-marker-alt"></i> 5 km</span>
+                                <span><i class="fas fa-star"></i> 4.7</span>
+                                <span><i class="fas fa-rupee-sign"></i> 50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=400&h=300&fit=crop" alt="Hussain Sagar">
+                    <div class="card-overlay">
+                        <div class="card-content">
+                            <h3>Hussain Sagar Lake</h3>
+                            <p>Beautiful lake with Buddha statue</p>
+                            <div class="card-stats">
+                                <span><i class="fas fa-map-marker-alt"></i> 8 km</span>
+                                <span><i class="fas fa-star"></i> 4.3</span>
+                                <span><i class="fas fa-rupee-sign"></i> Free</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/search.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,37 @@
+{
+  "places": [
+    {
+      "id": 1,
+      "name": "Golkonda Fort",
+      "type": "historical",
+      "distance": 0,
+      "rating": 4.5,
+      "price": 100,
+      "description": "Historic fortress with stunning architecture",
+      "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&h=400&fit=crop",
+      "location": "Hyderabad, Telangana"
+    },
+    {
+      "id": 2,
+      "name": "Charminar",
+      "type": "historical",
+      "distance": 5,
+      "rating": 4.7,
+      "price": 50,
+      "description": "Iconic monument of Hyderabad",
+      "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop",
+      "location": "Old City, Hyderabad"
+    },
+    {
+      "id": 3,
+      "name": "Hussain Sagar Lake",
+      "type": "natural",
+      "distance": 8,
+      "rating": 4.3,
+      "price": 0,
+      "description": "Beautiful lake with Buddha statue",
+      "image": "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=400&h=300&fit=crop",
+      "location": "Hyderabad, Telangana"
+    }
+  ]
+}

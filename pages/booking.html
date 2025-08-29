@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings - Travel Mantra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+        <div class="logo">Travel Mantra</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="distance.html">Distance</a></li>
+            <li><a href="booking.html">Bookings</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header>
+    <h1>Book Your Trip</h1>
+    <p>Plan and book your perfect Hyderabad experience</p>
+</header>
+
+<main>
+    <div class="booking-container">
+        <div class="booking-form-section">
+            <h3>New Booking</h3>
+            <form id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Select Place:</label>
+                        <select id="selectedPlace" required>
+                            <option value="">Choose a destination</option>
+                            <option value="Golkonda Fort">Golkonda Fort</option>
+                            <option value="Charminar">Charminar</option>
+                            <option value="Hussain Sagar Lake">Hussain Sagar Lake</option>
+                            <option value="Ramoji Film City">Ramoji Film City</option>
+                            <option value="Srisailam">Srisailam</option>
+                            <option value="Nagarjuna Sagar">Nagarjuna Sagar</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Visit Date:</label>
+                        <input type="date" id="visitDate" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Number of People:</label>
+                        <input type="number" id="numPeople" min="1" max="20" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tour Type:</label>
+                        <select id="tourType" required>
+                            <option value="self-guided">Self Guided</option>
+                            <option value="guided">Guided Tour</option>
+                            <option value="premium">Premium Experience</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Special Requirements:</label>
+                    <textarea id="specialReq" placeholder="Any special requirements or notes..."></textarea>
+                </div>
+                
+                <div class="price-display">
+                    <h4>Estimated Cost: ₹<span id="totalPrice">0</span></h4>
+                </div>
+                
+                <button type="submit">Book Now</button>
+            </form>
+        </div>
+        
+        <div class="bookings-list">
+            <h3>My Bookings</h3>
+            <div id="bookingsList">
+                <p>No bookings yet. Make your first booking!</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="map-section">
+        <h3>Location Map</h3>
+        <div id="map" class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243647.3160407725!2d78.24323!3d17.4123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0xae93b78392bafbc2!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1635789012345!5m2!1sen!2sin" 
+                width="100%" 
+                height="400" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+<script src="auth.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>
